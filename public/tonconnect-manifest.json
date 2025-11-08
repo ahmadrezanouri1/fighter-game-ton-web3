@@ -1,0 +1,19 @@
+{
+  "url": "http://localhost:3000",
+  "name": "Chandeh Game",
+  "iconUrl": "https://ton.org/download/ton_symbol.svg",
+  "termsOfUseUrl": "http://localhost:3000/terms",
+  "privacyPolicyUrl": "http://localhost:3000/privacy",
+  "manifestVersion": 2,
+  "items": [
+    {
+      "name": "tonkeeper",
+      "bridge": [
+        {
+          "type": "sse",
+          "url": "http://localhost:3000/bridge"
+        }
+      ]
+    }
+  ]
+}
